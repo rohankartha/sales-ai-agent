@@ -1,0 +1,55 @@
+from models.models import CustomerProfile
+
+
+CUSTOMER_PROFILES: list[CustomerProfile] = [
+    CustomerProfile(
+        id="lead-001",
+        name="Maya Chen",
+        company="Northstar Dental",
+        role="Operations Manager",
+        pain_point="missed follow-ups and inconsistent front-desk conversions",
+        budget_level="medium",
+        receptiveness=0.7,
+        primary_objection="price",
+    ),
+    CustomerProfile(
+        id="lead-002",
+        name="Luis Ortega",
+        company="Riverbend HVAC",
+        role="Owner",
+        pain_point="slow callback times after hours",
+        budget_level="high",
+        receptiveness=0.62,
+        primary_objection="integration",
+    ),
+    CustomerProfile(
+        id="lead-003",
+        name="Anika Patel",
+        company="Peak Legal Group",
+        role="Office Administrator",
+        pain_point="staff are too busy to answer every inbound lead",
+        budget_level="low",
+        receptiveness=0.48,
+        primary_objection="timing",
+    ),
+    CustomerProfile(
+        id="lead-004",
+        name="Jordan Bell",
+        company="Summit Home Care",
+        role="Growth Director",
+        pain_point="lost leads due to delayed intake responses",
+        budget_level="medium",
+        receptiveness=0.58,
+        primary_objection="trust",
+    ),
+    CustomerProfile(
+        id="lead-005",
+        name="Priya Raman",
+        company="ClearPath Wellness",
+        role="Founder",
+        pain_point="difficulty converting website inquiries into booked consultations",
+        budget_level="medium",
+        receptiveness=0.55,
+        primary_objection="no_need",
+    ),
+]
